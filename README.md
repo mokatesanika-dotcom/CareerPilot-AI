@@ -28,8 +28,11 @@ Your Personal AI Career Partner.
 - PDFPlumber
 - Requests
 
+
 ## How to Run
 
+```bash
 pip install -r requirements.txt
-
 streamlit run app.py
+```
+
